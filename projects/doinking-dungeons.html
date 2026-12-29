@@ -1,0 +1,3052 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" id="top">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="A 2D pinball-inspired dungeon crawler, developed in Unity as my capstone.">
+  <title>Doinking &amp; Dungeons | Taija Martinez</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <!-- Prevent a flash of the wrong theme before styles load. -->
+  <script>try { const t=localStorage.getItem('portfolio-theme'); if(t==='light'||t==='dark')document.documentElement.dataset.theme=t; } catch {}</script>
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/sections.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/theme.js"></script>
+  <script defer src="../js/navigation.js"></script>
+  <script defer src="../js/animations.js"></script>
+  <script defer src="../js/contact.js"></script>
+  <script defer src="../js/main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="../index.html#home" aria-label="Taija Martinez – home"><span class="bracket">&lt;</span>TM<span class="bracket">&gt;</span></a>
+    <nav class="desktop-nav glass" aria-label="Main navigation"><a href="../index.html#home">Home</a><a href="../index.html#about">About</a><a href="../index.html#projects">Projects</a><a href="../index.html#skills">Skills</a><a href="../index.html#education">Education</a><a href="../index.html#contact">Contact</a></nav>
+    <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch to light mode"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 4 9 9 0 1 0 20 15Z"/></svg></button>
+  </div>
+</header>
+<nav class="mobile-nav glass" aria-label="Mobile navigation"><a href="../index.html#home"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-7 9 7v10h-6v-6H9v6H3z"/></svg><span>Home</span></a><a href="../index.html#about"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M5 21v-3a7 7 0 0 1 14 0v3"/></svg><span>About</span></a><a href="../index.html#projects"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Projects</span></a><a href="../index.html#contact"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 6l9 7 9-7"/></svg><span>Contact</span></a></nav>
+<main id="main-content" class="docs container">
+    <a class="project-link" href="../index.html#projects">← All projects</a>
+    <div class="docs-grid">
+      <aside class="glass docs-sidebar" aria-label="Project sections"><h3>On this page</h3><a href="#overview">Overview</a><a href="#gallery">Game screenshots</a><a href="#role">My role</a><a href="#architecture">System architecture</a><a href="#technical-breakdown">Technical breakdown</a><a href="#challenges">Challenges &amp; lessons</a></aside>
+      <article class="docs-content">
+        <header class="docs-hero"><span class="status completed">Completed</span><h1>Doinking &amp; Dungeons</h1><p>A 2D pinball-inspired dungeon crawler, developed in Unity as my capstone.</p><div class="tag-list"><span class="tag">Unity</span><span class="tag">C#</span><span class="tag">Game systems</span></div></header>
+        <section id="overview" class="glass docs-panel"><h2>Overview</h2><p>I made Doinking &amp; Dungeons for my Software Development capstone at OTECH. I love playing video games, and I wanted to use my capstone as a chance to make one of my own.</p></section>
+        <section id="gallery" class="glass docs-panel">
+          <h2>Game screenshots</h2>
+          <div class="game-gallery">
+            <figure class="game-shot">
+              <a href="../assets/images/doinking-dungeons/main-menu.webp" target="_blank" rel="noopener" aria-label="Main menu — open full-size screenshot in a new tab"><img src="../assets/images/doinking-dungeons/main-menu.webp" alt="Pixel-art main menu with best kills and rooms, Play, Tutorial, Settings and Quit buttons." width="1919" height="1075" loading="lazy" decoding="async"></a>
+              <figcaption><strong>Main menu</strong><p>The menu includes the tutorial, settings, and the best results from previous runs.</p></figcaption>
+            </figure>
+            <figure class="game-shot">
+              <a href="../assets/images/doinking-dungeons/character-selection.webp" target="_blank" rel="noopener" aria-label="Character selection — open full-size screenshot in a new tab"><img src="../assets/images/doinking-dungeons/character-selection.webp" alt="Rogue character selection with the Double Strike ability description." width="1919" height="1067" loading="lazy" decoding="async"></a>
+              <figcaption><strong>Character selection</strong><p>Players can choose a character with a different ability, such as the Rogue’s Double Strike.</p></figcaption>
+            </figure>
+            <figure class="game-shot">
+              <a href="../assets/images/doinking-dungeons/dungeon-gameplay.webp" target="_blank" rel="noopener" aria-label="Dungeon gameplay — open full-size screenshot in a new tab"><img src="../assets/images/doinking-dungeons/dungeon-gameplay.webp" alt="Dungeon room showing the aiming dots, player, slime, treasure chest, colored pads and health and stamina bars." width="1916" height="1079" loading="lazy" decoding="async"></a>
+              <figcaption><strong>Dungeon gameplay</strong><p>The player aims and launches through rooms with enemies, treasure chests, and different types of pads.</p></figcaption>
+            </figure>
+            <figure class="game-shot">
+              <a href="../assets/images/doinking-dungeons/shop.webp" target="_blank" rel="noopener" aria-label="Shop — open full-size screenshot in a new tab"><img src="../assets/images/doinking-dungeons/shop.webp" alt="Mushroom shopkeeper and three barrels displaying items inside a dungeon room." width="1911" height="1073" loading="lazy" decoding="async"></a>
+              <figcaption><strong>Shop</strong><p>Mushy’s shop lets the player browse items between rooms.</p></figcaption>
+            </figure>
+            <figure class="game-shot">
+              <a href="../assets/images/doinking-dungeons/item-purchase.webp" target="_blank" rel="noopener" aria-label="Item purchases — open full-size screenshot in a new tab"><img src="../assets/images/doinking-dungeons/item-purchase.webp" alt="Charmcap Necklace item panel displaying a charisma multiplier, price and hold-to-buy progress bar." width="1919" height="1079" loading="lazy" decoding="async"></a>
+              <figcaption><strong>Item purchases</strong><p>The item panel shows the effect and price before the player holds E to purchase it.</p></figcaption>
+            </figure>
+            <figure class="game-shot">
+              <a href="../assets/images/doinking-dungeons/training.webp" target="_blank" rel="noopener" aria-label="Character training — open full-size screenshot in a new tab"><img src="../assets/images/doinking-dungeons/training.webp" alt="Mushy’s Training panel displaying the seven upgradeable stats and training cost." width="1919" height="1075" loading="lazy" decoding="async"></a>
+              <figcaption><strong>Character training</strong><p>Players can spend Ability Coins to upgrade character stats during a run.</p></figcaption>
+            </figure>
+          </div>
+        </section>
+        <section id="role" class="glass docs-panel"><h2>My role</h2><p>I developed the game on my own, from planning and programming to the UI, balancing, and testing. I used existing and purchased assets for the artwork and audio.</p></section><section id="architecture" class="glass docs-panel"><h2>System architecture</h2><p>The game uses several systems that work together during each dungeon run:</p><div class="flow-diagram"><span>Launch &amp; physics</span><span class="arrow">→</span><span>Room combat</span><span class="arrow">→</span><span>Loot &amp; progression</span><span class="arrow">→</span><span>Next room</span></div><p>The player launches through a room, fights enemies, collects loot, and upgrades their character before moving on.</p></section>
+        <section id="technical-breakdown" class="glass docs-panel">
+          <h2>Technical breakdown</h2>
+          <p>Here are five C# scripts from the game and what each one handles.</p>
+          <section class="system-card">
+            <h3>Player movement and physics</h3>
+            <p>This script controls how the player aims, builds launch power, and moves through a room. It also handles stamina, the aiming dots, and returning the player to the launch position during combat.</p>
+            <p class="source-methods"><code>UpdatePower</code> · <code>LaunchPlayer</code> · <code>PullBackToLaunchPosition</code></p>
+            
+            <details class="source-details">
+              <summary>View PlayerLauncher.cs</summary>
+              <div class="code-wrap">
+                <a class="project-link source-download" href="../assets/code/doinking-dungeons/PlayerLauncher.cs" download>Download PlayerLauncher.cs</a>
+                <pre tabindex="0" aria-label="PlayerLauncher.cs source code"><code>
+using UnityEngine;
+using UnityEngine.InputSystem;
+using System.Collections;
+
+public class PlayerLauncher : MonoBehaviour
+{
+    [Header(&quot;Player Movement&quot;)]
+    public float movementSpeed = 5f;
+    public float movementRange = 4.5f;
+
+    [Header(&quot;Launch Settings&quot;)]
+    public float powerChangeSpeed = 0.3f;
+    public float baseLaunchForce = 3f;
+    public float forcePerPower = 3f;
+
+    [Header(&quot;Stamina Settings&quot;)]
+    public float baseStamina = 100f;
+    public float staminaPerEndurancePoint = 15f;
+    public float maxStamina = 100f;
+    public float staminaCostPerPower = 5f;
+
+    [Header(&quot;Aim Dots&quot;)]
+    public float dotSpacing = 0.25f;
+    public float dotSize = 0.15f;
+
+    [Header(&quot;Return Settings&quot;)]
+    public Transform entrancePoint;
+    public float stopSpeed = 0.35f;
+    public float returnDelay = 0.5f;
+    public float pullBackDuration = 0.8f;
+
+    [Header(&quot;Exit Gate&quot;)]
+    public ExitGate exitGate;
+
+    [Header(&quot;Exit Doinks&quot;)]
+    public int maxExitDoinks = 3;
+
+    private int exitDoinksRemaining;
+
+    public int ExitDoinksRemaining
+    {
+        get { return exitDoinksRemaining; }
+    }
+
+    private Rigidbody2D rb;
+    private Camera mainCamera;
+
+    private int currentPower = 1;
+    private int powerDirection = 1;
+    private float powerTimer;
+
+    private float currentStamina;
+
+    public float CurrentStamina
+    {
+        get { return currentStamina; }
+    }
+
+    private float stopTimer;
+    private float bonusMaxStamina;
+    private PlayerTrainingStats trainingStats;
+
+    private Vector2 startingPosition;
+    private Vector2 launchPosition;
+
+    private bool hasLaunched = false;
+    private bool isReturning = false;
+    private bool launchedDuringCombat = false;
+
+    private SpriteRenderer[] aimDots;
+    private GameObject dotsParent;
+    private Sprite dotSprite;
+    private Texture2D dotTexture;
+
+    // Room cleared
+    public bool HasFreeExitDoinks
+    {
+        get
+        {
+            return exitGate != null &amp;&amp;
+                   exitGate.IsUnlocked;
+        }
+    }
+
+    public bool CanAffordLaunch
+    {
+        get
+        {
+            return HasFreeExitDoinks ||
+                   currentStamina &gt;= staminaCostPerPower;
+        }
+    }
+
+    public bool IsShotInProgress
+    {
+        get
+        {
+            return hasLaunched || isReturning;
+        }
+    }
+
+    public bool OutOfExitDoinks
+    {
+        get
+        {
+            return HasFreeExitDoinks &amp;&amp;
+                   exitDoinksRemaining &lt;= 0 &amp;&amp;
+                   !IsShotInProgress;
+        }
+    }
+
+    void Start()
+    {
+        rb = GetComponent&lt;Rigidbody2D&gt;();
+        mainCamera = Camera.main;
+
+        if (exitGate == null)
+            exitGate = FindFirstObjectByType&lt;ExitGate&gt;();
+
+        startingPosition = rb.position;
+        launchPosition = startingPosition;
+
+        trainingStats =
+            GetComponent&lt;PlayerTrainingStats&gt;();
+
+        RefreshStaminaFromEndurance();
+        currentStamina = maxStamina;
+
+        exitDoinksRemaining = maxExitDoinks;
+
+        CreateAimDots();
+    }
+
+    void Update()
+    {
+        RefreshStaminaFromEndurance();
+
+        if (hasLaunched)
+        {
+            if (!isReturning)
+                CheckPlayerSpeed();
+        }
+        else
+        {
+            UpdatePower();
+
+            if (Mouse.current != null &amp;&amp;
+                Mouse.current.leftButton.wasPressedThisFrame)
+            {
+                LaunchPlayer();
+            }
+        }
+
+        UpdateAimDots();
+    }
+
+    void FixedUpdate()
+    {
+        MovePlayer();
+    }
+
+    // Move along the entrance
+    void MovePlayer()
+    {
+        if (hasLaunched ||
+            isReturning ||
+            HasFreeExitDoinks)
+        {
+            return;
+        }
+
+        if (Keyboard.current == null ||
+            mainCamera == null)
+        {
+            return;
+        }
+
+        float movement = 0f;
+
+        if (Keyboard.current.aKey.isPressed)
+            movement -= 1f;
+
+        if (Keyboard.current.dKey.isPressed)
+            movement += 1f;
+
+        if (movement == 0f)
+            return;
+
+        float centerX = entrancePoint != null
+            ? entrancePoint.position.x
+            : startingPosition.x;
+
+        float leftLimit =
+            centerX - movementRange;
+
+        float rightLimit =
+            centerX + movementRange;
+
+        float halfWidth =
+            mainCamera.orthographicSize *
+            mainCamera.aspect;
+
+        float cameraX =
+            mainCamera.transform.position.x;
+
+        leftLimit = Mathf.Max(
+            leftLimit,
+            cameraX - halfWidth + 1f
+        );
+
+        rightLimit = Mathf.Min(
+            rightLimit,
+            cameraX + halfWidth - 1f
+        );
+
+        if (leftLimit &gt; rightLimit)
+            return;
+
+        Vector2 newPosition = rb.position;
+
+        newPosition.x = Mathf.Clamp(
+            newPosition.x +
+            movement *
+            movementSpeed *
+            Time.fixedDeltaTime,
+            leftLimit,
+            rightLimit
+        );
+
+        newPosition.y = entrancePoint != null
+            ? entrancePoint.position.y
+            : startingPosition.y;
+
+        rb.MovePosition(newPosition);
+    }
+
+    // Cycle power from 1 to 4
+    void UpdatePower()
+    {
+        powerTimer += Time.deltaTime;
+
+        float interval = Mathf.Max(
+            0.05f,
+            powerChangeSpeed
+        );
+
+        while (powerTimer &gt;= interval)
+        {
+            powerTimer -= interval;
+            currentPower += powerDirection;
+
+            if (currentPower &gt;= 4)
+            {
+                currentPower = 4;
+                powerDirection = -1;
+            }
+            else if (currentPower &lt;= 1)
+            {
+                currentPower = 1;
+                powerDirection = 1;
+            }
+        }
+    }
+
+    // Aim toward the mouse
+    Vector2 GetAimDirection()
+    {
+        if (mainCamera == null ||
+            Mouse.current == null)
+        {
+            return Vector2.up;
+        }
+
+        Vector2 mousePosition =
+            Mouse.current.position.ReadValue();
+
+        Vector3 screenPosition = new Vector3(
+            mousePosition.x,
+            mousePosition.y,
+            Mathf.Abs(
+                transform.position.z -
+                mainCamera.transform.position.z
+            )
+        );
+
+        Vector3 mouseWorld =
+            mainCamera.ScreenToWorldPoint(
+                screenPosition
+            );
+
+        Vector2 direction =
+            (Vector2)(
+                mouseWorld - transform.position
+            );
+
+        if (direction.sqrMagnitude &lt; 0.001f)
+            return Vector2.up;
+
+        return direction.normalized;
+    }
+
+    // Launch the player
+    void LaunchPlayer()
+    {
+        bool freeLaunch = HasFreeExitDoinks;
+
+        float staminaCost =
+            currentPower * staminaCostPerPower;
+
+        if (freeLaunch)
+        {
+            if (exitDoinksRemaining &lt;= 0)
+            {
+                Debug.Log(&quot;NO EXIT DOINKS LEFT!&quot;);
+                return;
+            }
+
+            exitDoinksRemaining--;
+
+            Debug.Log(
+                &quot;Exit doinks remaining: &quot; +
+                exitDoinksRemaining
+            );
+        }
+        else
+        {
+            if (currentStamina &lt; staminaCost)
+            {
+                Debug.Log(
+                    &quot;Not enough stamina!&quot;
+                );
+                return;
+            }
+
+            currentStamina -= staminaCost;
+        }
+
+        launchPosition = rb.position;
+        launchedDuringCombat = !freeLaunch;
+
+        float launchForce =
+            baseLaunchForce +
+            currentPower * forcePerPower;
+
+        Vector2 direction = GetAimDirection();
+
+        rb.linearVelocity = Vector2.zero;
+
+        rb.AddForce(
+            direction * launchForce,
+            ForceMode2D.Impulse
+        );
+
+        hasLaunched = true;
+        stopTimer = 0f;
+
+        if (freeLaunch)
+        {
+            Debug.Log(
+                &quot;FREE DOINK! Power: &quot; +
+                currentPower
+            );
+        }
+        else
+        {
+            Debug.Log(
+                &quot;DOINK! Power: &quot; +
+                currentPower +
+                &quot; | Stamina left: &quot; +
+                currentStamina
+            );
+        }
+    }
+
+    // Check when the player slows down
+    void CheckPlayerSpeed()
+    {
+        float speed =
+            rb.linearVelocity.magnitude;
+
+        if (speed &lt;= stopSpeed)
+        {
+            stopTimer += Time.deltaTime;
+
+            if (stopTimer &gt;= returnDelay)
+            {
+                if (launchedDuringCombat)
+                    ReturnToLaunchPosition();
+                else
+                    StopAtLandingSpot();
+            }
+        }
+        else
+        {
+            stopTimer = 0f;
+        }
+    }
+
+    // Stop after a free exit doink
+    void StopAtLandingSpot()
+    {
+        rb.linearVelocity = Vector2.zero;
+        rb.angularVelocity = 0f;
+
+        hasLaunched = false;
+        isReturning = false;
+        launchedDuringCombat = false;
+        stopTimer = 0f;
+
+        ResetPower();
+
+        Debug.Log(
+            &quot;Landed! Ready for another free doink!&quot;
+        );
+    }
+
+    // Return after combat
+    void ReturnToLaunchPosition()
+    {
+        if (isReturning)
+            return;
+
+        StartCoroutine(
+            PullBackToLaunchPosition()
+        );
+    }
+
+    IEnumerator PullBackToLaunchPosition()
+    {
+        isReturning = true;
+
+        rb.linearVelocity = Vector2.zero;
+        rb.angularVelocity = 0f;
+        rb.simulated = false;
+
+        Vector3 startPosition =
+            transform.position;
+
+        Vector3 targetPosition = new Vector3(
+            launchPosition.x,
+            launchPosition.y,
+            transform.position.z
+        );
+
+        float elapsed = 0f;
+
+        float duration = Mathf.Max(
+            0.05f,
+            pullBackDuration
+        );
+
+        while (elapsed &lt; duration)
+        {
+            elapsed += Time.deltaTime;
+
+            float t = Mathf.Clamp01(
+                elapsed / duration
+            );
+
+            float smoothT =
+                t * t * (3f - 2f * t);
+
+            transform.position = Vector3.Lerp(
+                startPosition,
+                targetPosition,
+                smoothT
+            );
+
+            yield return null;
+        }
+
+        transform.position = targetPosition;
+        rb.position = targetPosition;
+
+        rb.simulated = true;
+        rb.linearVelocity = Vector2.zero;
+        rb.angularVelocity = 0f;
+
+        hasLaunched = false;
+        isReturning = false;
+        launchedDuringCombat = false;
+        stopTimer = 0f;
+
+        ResetPower();
+
+        Debug.Log(
+            &quot;Player returned to launch position!&quot;
+        );
+    }
+
+    // Reset launch power
+    void ResetPower()
+    {
+        currentPower = 1;
+        powerDirection = 1;
+        powerTimer = 0f;
+    }
+
+    // Endurance increases maximum stamina
+    public void RefreshStaminaFromEndurance()
+    {
+        if (trainingStats == null)
+        {
+            trainingStats =
+                GetComponent&lt;PlayerTrainingStats&gt;();
+        }
+
+        int endurance = trainingStats != null
+            ? trainingStats.GetStat(
+                TrainingStat.Endurance
+            )
+            : 10;
+
+        float newMax = Mathf.Max(
+            10f,
+            baseStamina +
+            (endurance - 10) *
+            staminaPerEndurancePoint +
+            bonusMaxStamina
+        );
+
+        if (Mathf.Approximately(
+            newMax,
+            maxStamina))
+        {
+            return;
+        }
+
+        float change =
+            newMax - maxStamina;
+
+        maxStamina = newMax;
+
+        currentStamina = Mathf.Clamp(
+            currentStamina + change,
+            0f,
+            maxStamina
+        );
+
+        Debug.Log(
+            &quot;END: &quot; + endurance +
+            &quot; | Max Stamina: &quot; +
+            maxStamina
+        );
+    }
+
+    // Extra maximum stamina
+    public void UpgradeMaxStamina(float amount)
+    {
+        if (amount &lt;= 0f)
+            return;
+
+        bonusMaxStamina += amount;
+        RefreshStaminaFromEndurance();
+    }
+
+    // Restore stamina from combos
+    public void RestoreStamina(float amount)
+    {
+        if (amount &lt;= 0f)
+            return;
+
+        currentStamina = Mathf.Clamp(
+            currentStamina + amount,
+            0f,
+            maxStamina
+        );
+
+        Debug.Log(
+            &quot;Stamina restored: +&quot; +
+            amount +
+            &quot; | Current: &quot; +
+            currentStamina
+        );
+    }
+
+    // Refill at the start of a room
+    public void RefillStaminaForNewRoom()
+    {
+        RefreshStaminaFromEndurance();
+        currentStamina = maxStamina;
+
+        Debug.Log(
+            &quot;Stamina refilled to &quot; +
+            currentStamina
+        );
+    }
+
+    // Reset for the next dungeon room
+    public void ResetForNewRoom()
+    {
+        StopAllCoroutines();
+
+        rb.simulated = true;
+        rb.linearVelocity = Vector2.zero;
+        rb.angularVelocity = 0f;
+
+        Vector2 newPosition = entrancePoint != null
+            ? (Vector2)entrancePoint.position
+            : startingPosition;
+
+        rb.position = newPosition;
+
+        transform.position = new Vector3(
+            newPosition.x,
+            newPosition.y,
+            transform.position.z
+        );
+
+        launchPosition = newPosition;
+
+        hasLaunched = false;
+        isReturning = false;
+        launchedDuringCombat = false;
+        stopTimer = 0f;
+
+        ResetPower();
+        RefillStaminaForNewRoom();
+
+        exitDoinksRemaining = maxExitDoinks;
+
+        Debug.Log(
+            &quot;Player ready for the next room!&quot;
+        );
+    }
+
+    // Create the aiming dots
+    void CreateAimDots()
+    {
+        dotsParent = new GameObject(
+            &quot;Aim Dots&quot;
+        );
+
+        dotTexture = new Texture2D(
+            12,
+            12,
+            TextureFormat.RGBA32,
+            false
+        );
+
+        dotTexture.filterMode =
+            FilterMode.Point;
+
+        for (int x = 0; x &lt; 12; x++)
+        {
+            for (int y = 0; y &lt; 12; y++)
+            {
+                float distance =
+                    Vector2.Distance(
+                        new Vector2(x, y),
+                        new Vector2(5.5f, 5.5f)
+                    );
+
+                dotTexture.SetPixel(
+                    x,
+                    y,
+                    distance &lt;= 4.5f
+                        ? Color.white
+                        : Color.clear
+                );
+            }
+        }
+
+        dotTexture.Apply();
+
+        dotSprite = Sprite.Create(
+            dotTexture,
+            new Rect(0, 0, 12, 12),
+            new Vector2(0.5f, 0.5f),
+            12f
+        );
+
+        aimDots = new SpriteRenderer[16];
+
+        for (int i = 0; i &lt; aimDots.Length; i++)
+        {
+            GameObject dot =
+                new GameObject(&quot;Aim Dot&quot;);
+
+            dot.transform.SetParent(
+                dotsParent.transform
+            );
+
+            dot.transform.localScale =
+                Vector3.one * dotSize;
+
+            SpriteRenderer sr =
+                dot.AddComponent&lt;SpriteRenderer&gt;();
+
+            sr.sprite = dotSprite;
+            sr.color = Color.white;
+            sr.sortingOrder = 100;
+
+            aimDots[i] = sr;
+        }
+    }
+
+    // Update the aiming dots
+    void UpdateAimDots()
+    {
+        if (aimDots == null)
+            return;
+
+        Vector2 direction = GetAimDirection();
+
+        int visibleDots =
+            currentPower * 4;
+
+        for (int i = 0; i &lt; aimDots.Length; i++)
+        {
+            bool showDot =
+                !hasLaunched &amp;&amp;
+                !isReturning &amp;&amp;
+                i &lt; visibleDots;
+
+            aimDots[i].gameObject.SetActive(
+                showDot
+            );
+
+            if (!showDot)
+                continue;
+
+            float distance =
+                0.55f + i * dotSpacing;
+
+            Vector2 position =
+                (Vector2)transform.position +
+                direction * distance;
+
+            aimDots[i].transform.position =
+                position;
+        }
+    }
+
+    // Extra exit doinks from items
+    public void UpgradeExitDoinks(int amount)
+    {
+        if (amount &lt;= 0)
+            return;
+
+        maxExitDoinks += amount;
+        exitDoinksRemaining += amount;
+
+        Debug.Log(
+            &quot;Max exit doinks: &quot; +
+            maxExitDoinks
+        );
+    }
+
+    void OnDestroy()
+    {
+        if (dotsParent != null)
+            Destroy(dotsParent);
+
+        if (dotSprite != null)
+            Destroy(dotSprite);
+
+        if (dotTexture != null)
+            Destroy(dotTexture);
+    }
+}
+</code></pre>
+              </div>
+            </details>
+          </section>
+          <section class="system-card">
+            <h3>Procedural room generation</h3>
+            <p>This script generates rooms by placing the exit, treasure chests, circular pads, wall pads, and enemies. It checks the available floor space and keeps objects away from the entrance and exit. Luck also affects the number of chests it tries to spawn.</p>
+            <p class="source-methods"><code>GenerateRoom</code> · <code>GenerateChests</code> · <code>IsPositionClear</code></p>
+            
+            <details class="source-details">
+              <summary>View RoomGenerator.cs</summary>
+              <div class="code-wrap">
+                <a class="project-link source-download" href="../assets/code/doinking-dungeons/RoomGenerator.cs" download>Download RoomGenerator.cs</a>
+                <pre tabindex="0" aria-label="RoomGenerator.cs source code"><code>
+using UnityEngine;
+using System.Collections.Generic;
+using UnityEngine.Tilemaps;
+
+public class RoomGenerator : MonoBehaviour
+{
+    [Header(&quot;References&quot;)]
+    public Camera roomCamera;
+    public Transform player;
+    public Transform entrancePoint;
+    public Transform exitPoint;
+
+    [Header(&quot;Dungeon Floor Art&quot;)]
+    public DungeonFloorGenerator floorGenerator;
+
+    [Header(&quot;Circular Pad Prefabs&quot;)]
+    public GameObject[] circularPads;
+
+    [Header(&quot;Wall Pad Prefabs&quot;)]
+    public GameObject[] wallPads;
+
+    [Header(&quot;Enemy Prefabs&quot;)]
+    public GameObject[] enemyPrefabs;
+
+    [Header(&quot;Enemy Settings&quot;)]
+    public int startingEnemyCount = 1;
+    public float enemySpacing = 1.5f;
+
+    [Header(&quot;Treasure Chests&quot;)]
+    public GameObject redChestPrefab;
+    public GameObject blueChestPrefab;
+    public GameObject greenChestPrefab;
+    public float chestSpacing = 2.5f;
+    public float luckPerExtraChest = 5f;
+
+    [Range(0f, 1f)]
+    public float baseBlueChestChance = 0.25f;
+
+    public float blueChancePerLuck = 0.02f;
+
+    [Range(0f, 1f)]
+    public float maxBlueChestChance = 0.70f;
+
+    [Range(0f, 1f)]
+    public float baseGreenChestChance = 0.20f;
+
+    [Header(&quot;Room Settings&quot;)]
+    public int circularPadCount = 3;
+    public int wallPadCount = 2;
+    public float wallThickness = 0.5f;
+    public float entranceClearance = 2f;
+    public float exitClearance = 2f;
+    public float padSpacing = 1.5f;
+
+    [Header(&quot;Stone Wall Clearance&quot;)]
+    public float backWallDepth = 3f;
+    public float wallPadGap = 0.1f;
+    public float interiorClearance = 1f;
+
+    [Header(&quot;Top Wall Pad Position&quot;)]
+    public float topWallPadRaise = 1f;
+
+    [Header(&quot;Exit Position&quot;)]
+    public float exitTriggerBelowWall = 0.2f;
+
+    [Header(&quot;Keep Pads Away From Gates&quot;)]
+    public float topExitPadClearance = 3f;
+    public float bottomEntrancePadClearance = 3f;
+
+    [Header(&quot;Wall Pad Overlap Protection&quot;)]
+    public float wallPadVisualGap = 0.35f;
+    public int wallPadSpawnAttempts = 120;
+
+    private List&lt;Vector2&gt; usedPositions =
+        new List&lt;Vector2&gt;();
+
+    private List&lt;GameObject&gt; generatedPads =
+        new List&lt;GameObject&gt;();
+
+    private List&lt;GameObject&gt; generatedEnemies =
+        new List&lt;GameObject&gt;();
+
+    private List&lt;GameObject&gt; generatedChests =
+        new List&lt;GameObject&gt;();
+
+    void Start()
+    {
+        if (roomCamera == null)
+            roomCamera = Camera.main;
+
+        GenerateRoom();
+    }
+
+    // make the next room
+    public void GenerateRoom()
+    {
+        if (roomCamera == null)
+        {
+            Debug.LogWarning(&quot;room camera is missing&quot;);
+            return;
+        }
+
+        ClearGeneratedPads();
+        ClearGeneratedEnemies();
+        ClearGeneratedChests();
+
+        usedPositions.Clear();
+
+        if (floorGenerator != null)
+        {
+            floorGenerator.GenerateFloor(roomCamera);
+        }
+
+        ChooseRandomExit();
+
+        // spawn chests before other objects
+        GenerateChests();
+
+        GenerateCircularPads();
+        GenerateWallPads();
+        GenerateEnemies();
+
+        Debug.Log(&quot;random room generated!&quot;);
+    }
+
+    // find the space inside the walls
+    Rect GetPlayableArea(float clearance)
+    {
+        float halfHeight =
+            roomCamera.orthographicSize;
+
+        float halfWidth =
+            halfHeight * roomCamera.aspect;
+
+        Vector2 center =
+            roomCamera.transform.position;
+
+        float sideInset =
+            wallThickness + clearance;
+
+        float bottomInset =
+            wallThickness + clearance;
+
+        float topInset =
+            Mathf.Max(
+                wallThickness,
+                backWallDepth
+            ) + clearance;
+
+        float minX =
+            center.x - halfWidth + sideInset;
+
+        float maxX =
+            center.x + halfWidth - sideInset;
+
+        float minY =
+            center.y - halfHeight + bottomInset;
+
+        float maxY =
+            center.y + halfHeight - topInset;
+
+        return Rect.MinMaxRect(
+            minX,
+            minY,
+            maxX,
+            maxY
+        );
+    }
+
+    // spawn exit on the top wall
+    void ChooseRandomExit()
+    {
+        if (exitPoint == null || roomCamera == null)
+        {
+            Debug.LogWarning(&quot;exit or camera is missing&quot;);
+            return;
+        }
+
+        float halfHeight =
+            roomCamera.orthographicSize;
+
+        float halfWidth =
+            halfHeight * roomCamera.aspect;
+
+        Vector3 center =
+            roomCamera.transform.position;
+
+        float horizontalRange = Mathf.Max(
+            0f,
+            halfWidth - wallThickness - 2.5f
+        );
+
+        float exitX =
+            center.x + Random.Range(
+                -horizontalRange,
+                horizontalRange
+            );
+
+        // line exit up with wall tiles
+        DungeonWallGenerator walls =
+            FindFirstObjectByType&lt;DungeonWallGenerator&gt;();
+
+        if (walls != null)
+        {
+            Tilemap tilemap =
+                walls.GetComponent&lt;Tilemap&gt;();
+
+            if (tilemap != null)
+            {
+                Vector3Int cell =
+                    tilemap.WorldToCell(
+                        new Vector3(
+                            exitX,
+                            center.y,
+                            0f
+                        )
+                    );
+
+                exitX =
+                    tilemap.GetCellCenterWorld(cell).x;
+            }
+        }
+
+        float backWallBottom =
+            center.y + halfHeight
+            - Mathf.Max(
+                wallThickness,
+                backWallDepth
+            );
+
+        float exitY =
+            backWallBottom - exitTriggerBelowWall;
+
+        exitPoint.position = new Vector3(
+            exitX,
+            exitY,
+            exitPoint.position.z
+        );
+
+        exitPoint.rotation = Quaternion.identity;
+
+        Debug.Log(
+            &quot;exit spawned on top wall at &quot; +
+            exitPoint.position
+        );
+    }
+
+    // spawn random chests
+    void GenerateChests()
+    {
+        if (redChestPrefab == null &amp;&amp;
+            blueChestPrefab == null &amp;&amp;
+            greenChestPrefab == null)
+        {
+            Debug.LogWarning(
+                &quot;No treasure chest prefabs assigned!&quot;
+            );
+            return;
+        }
+
+        PlayerItemInventory inventory = null;
+
+        if (player != null)
+        {
+            inventory =
+                player.GetComponent&lt;PlayerItemInventory&gt;();
+
+            if (inventory == null)
+            {
+                inventory =
+                    player.GetComponentInParent&lt;PlayerItemInventory&gt;();
+            }
+        }
+
+        float luck = inventory != null
+            ? Mathf.Max(0f, inventory.GetLuckBonus())
+            : 0f;
+
+        // luck can give extra chests
+        float extraChests =
+            luck / Mathf.Max(0.01f, luckPerExtraChest);
+
+        int guaranteedExtraChests =
+            Mathf.FloorToInt(extraChests);
+
+        float extraChance =
+            extraChests - guaranteedExtraChests;
+
+        int wantedChests =
+            1 + guaranteedExtraChests;
+
+        if (Random.value &lt; extraChance)
+        {
+            wantedChests++;
+        }
+
+        Rect area = GetPlayableArea(
+            Mathf.Max(1f, interiorClearance)
+        );
+
+        if (area.width &lt;= 0f ||
+            area.height &lt;= 0f)
+        {
+            Debug.LogWarning(
+                &quot;Not enough floor space for chests!&quot;
+            );
+            return;
+        }
+
+        int spawned = 0;
+
+        for (int i = 0; i &lt; wantedChests; i++)
+        {
+            bool placed = false;
+
+            // try random spots first
+            for (int attempt = 0; attempt &lt; 100; attempt++)
+            {
+                Vector2 position = new Vector2(
+                    Random.Range(area.xMin, area.xMax),
+                    Random.Range(area.yMin, area.yMax)
+                );
+
+                if (TrySpawnChest(position, luck))
+                {
+                    placed = true;
+                    spawned++;
+                    break;
+                }
+            }
+
+            // check the floor grid if needed
+            if (!placed)
+            {
+                for (float y = area.yMin;
+                     y &lt;= area.yMax &amp;&amp; !placed;
+                     y += 0.5f)
+                {
+                    for (float x = area.xMin;
+                         x &lt;= area.xMax;
+                         x += 0.5f)
+                    {
+                        Vector2 position =
+                            new Vector2(x, y);
+
+                        if (TrySpawnChest(position, luck))
+                        {
+                            placed = true;
+                            spawned++;
+                            break;
+                        }
+                    }
+                }
+            }
+
+            if (!placed)
+            {
+                Debug.Log(
+                    &quot;No more room for extra chests.&quot;
+                );
+                break;
+            }
+        }
+
+        Debug.Log(
+            &quot;Chests spawned: &quot; +
+            spawned + &quot;/&quot; + wantedChests +
+            &quot; | Luck: &quot; + luck.ToString(&quot;F1&quot;)
+        );
+    }
+
+    // spawn a red blue or green chest
+    bool TrySpawnChest(Vector2 position, float luck)
+    {
+        if (!IsPositionClear(
+            position,
+            chestSpacing,
+            false,
+            true))
+        {
+            return false;
+        }
+
+        // luck improves blue chest chance
+        float blueChance = blueChestPrefab != null
+            ? Mathf.Clamp(
+                baseBlueChestChance +
+                luck * blueChancePerLuck,
+                0f,
+                Mathf.Clamp01(maxBlueChestChance)
+            )
+            : 0f;
+
+        // green chests heal the player
+        float greenChance = greenChestPrefab != null
+            ? Mathf.Clamp(
+                baseGreenChestChance,
+                0f,
+                1f - blueChance
+            )
+            : 0f;
+
+        float roll = Random.value;
+        GameObject prefab;
+
+        if (roll &lt; greenChance)
+        {
+            prefab = greenChestPrefab;
+        }
+        else if (roll &lt; greenChance + blueChance)
+        {
+            prefab = blueChestPrefab;
+        }
+        else
+        {
+            prefab = redChestPrefab;
+        }
+
+        // use another chest if one is missing
+        if (prefab == null)
+        {
+            if (redChestPrefab != null)
+                prefab = redChestPrefab;
+            else if (blueChestPrefab != null)
+                prefab = blueChestPrefab;
+            else
+                prefab = greenChestPrefab;
+        }
+
+        if (prefab == null)
+            return false;
+
+        GameObject chest = Instantiate(
+            prefab,
+            position,
+            Quaternion.identity,
+            transform
+        );
+
+        generatedChests.Add(chest);
+        usedPositions.Add(position);
+
+        return true;
+    }
+
+    // remove old chests
+    void ClearGeneratedChests()
+    {
+        foreach (GameObject chest in generatedChests)
+        {
+            if (chest != null)
+            {
+                chest.SetActive(false);
+                Destroy(chest);
+            }
+        }
+
+        generatedChests.Clear();
+    }
+
+    // spawn round pads
+    void GenerateCircularPads()
+    {
+        if (circularPads == null ||
+            circularPads.Length == 0)
+        {
+            return;
+        }
+
+        Rect area = GetPlayableArea(
+            Mathf.Max(0.5f, interiorClearance)
+        );
+
+        if (area.width &lt;= 0f ||
+            area.height &lt;= 0f)
+        {
+            Debug.LogWarning(
+                &quot;not enough room for circle pads&quot;
+            );
+            return;
+        }
+
+        for (int i = 0; i &lt; circularPadCount; i++)
+        {
+            for (int attempt = 0; attempt &lt; 50; attempt++)
+            {
+                Vector2 position = new Vector2(
+                    Random.Range(
+                        area.xMin,
+                        area.xMax
+                    ),
+                    Random.Range(
+                        area.yMin,
+                        area.yMax
+                    )
+                );
+
+                if (!IsPositionClear(
+                    position,
+                    padSpacing
+                ))
+                {
+                    continue;
+                }
+
+                GameObject prefab = circularPads[
+                    Random.Range(
+                        0,
+                        circularPads.Length
+                    )
+                ];
+
+                if (prefab == null)
+                    continue;
+
+                GameObject newPad = Instantiate(
+                    prefab,
+                    position,
+                    Quaternion.identity,
+                    transform
+                );
+
+                generatedPads.Add(newPad);
+                usedPositions.Add(position);
+
+                break;
+            }
+        }
+    }
+
+    // spawn long wall pads
+    void GenerateWallPads()
+    {
+        if (wallPads == null ||
+            wallPads.Length == 0)
+        {
+            return;
+        }
+
+        float halfHeight =
+            roomCamera.orthographicSize;
+
+        float halfWidth =
+            halfHeight * roomCamera.aspect;
+
+        Vector2 center =
+            roomCamera.transform.position;
+
+        float padLength = 2f;
+        float padThickness = 0.5f;
+
+        float gap = Mathf.Max(
+            0.02f,
+            wallPadGap
+        );
+
+        float topOfPlayableFloor =
+            center.y + halfHeight
+            - Mathf.Max(
+                wallThickness,
+                backWallDepth
+            );
+
+        float bottomOfPlayableFloor =
+            center.y - halfHeight
+            + wallThickness;
+
+        float horizontalRange = Mathf.Max(
+            0f,
+            halfWidth
+            - wallThickness
+            - padLength / 2f
+            - 0.5f
+        );
+
+        float minSideY =
+            bottomOfPlayableFloor
+            + padLength / 2f
+            + 0.3f;
+
+        float maxSideY =
+            topOfPlayableFloor
+            - padLength / 2f
+            - 0.3f;
+
+        for (int i = 0; i &lt; wallPadCount; i++)
+        {
+            bool spawned = false;
+
+            for (int attempt = 0;
+                 attempt &lt; Mathf.Max(
+                     1,
+                     wallPadSpawnAttempts
+                 );
+                 attempt++)
+            {
+                // pick a random wall
+                int side = Random.Range(0, 4);
+
+                Vector2 position = center;
+                float rotation = 0f;
+
+                switch (side)
+                {
+                    case 0:
+                        // top wall
+                        position.x += Random.Range(
+                            -horizontalRange,
+                            horizontalRange
+                        );
+
+                        // keep exit clear
+                        if (exitPoint != null)
+                        {
+                            if (Mathf.Abs(
+                                position.x -
+                                exitPoint.position.x
+                            ) &lt; topExitPadClearance)
+                            {
+                                continue;
+                            }
+                        }
+
+                        position.y =
+                            topOfPlayableFloor
+                            + topWallPadRaise
+                            - padThickness / 2f
+                            - gap;
+
+                        rotation = 0f;
+                        break;
+
+                    case 1:
+                        // bottom wall
+                        position.x += Random.Range(
+                            -horizontalRange,
+                            horizontalRange
+                        );
+
+                        // keep entrance clear
+                        if (entrancePoint != null)
+                        {
+                            if (Mathf.Abs(
+                                position.x -
+                                entrancePoint.position.x
+                            ) &lt; bottomEntrancePadClearance)
+                            {
+                                continue;
+                            }
+                        }
+
+                        position.y =
+                            bottomOfPlayableFloor
+                            + padThickness / 2f
+                            + gap;
+
+                        rotation = 0f;
+                        break;
+
+                    case 2:
+                        // left wall
+                        if (maxSideY &lt;= minSideY)
+                            continue;
+
+                        position.x =
+                            center.x - halfWidth
+                            + wallThickness
+                            + padThickness / 2f
+                            + gap;
+
+                        position.y = Random.Range(
+                            minSideY,
+                            maxSideY
+                        );
+
+                        rotation = 90f;
+                        break;
+
+                    case 3:
+                        // right wall
+                        if (maxSideY &lt;= minSideY)
+                            continue;
+
+                        position.x =
+                            center.x + halfWidth
+                            - wallThickness
+                            - padThickness / 2f
+                            - gap;
+
+                        position.y = Random.Range(
+                            minSideY,
+                            maxSideY
+                        );
+
+                        rotation = 90f;
+                        break;
+                }
+
+                if (!IsPositionClear(
+                    position,
+                    padLength + 0.5f,
+                    true))
+                {
+                    continue;
+                }
+
+                GameObject prefab = wallPads[
+                    Random.Range(
+                        0,
+                        wallPads.Length
+                    )
+                ];
+
+                if (prefab == null)
+                    continue;
+
+                GameObject newPad = Instantiate(
+                    prefab,
+                    position,
+                    Quaternion.Euler(
+                        0f,
+                        0f,
+                        rotation
+                    ),
+                    transform
+                );
+
+                // flip art if needed
+                FixWallPadArt(newPad, side);
+
+                if (PadArtworkOverlaps(newPad))
+                {
+                    newPad.SetActive(false);
+                    Destroy(newPad);
+
+                    continue;
+                }
+
+                generatedPads.Add(newPad);
+                usedPositions.Add(position);
+
+                spawned = true;
+                break;
+            }
+
+            if (!spawned)
+            {
+                Debug.LogWarning(
+                    &quot;couldnt find space for wall pad &quot; +
+                    (i + 1)
+                );
+            }
+        }
+    }
+
+    // fix wall pad direction
+    void FixWallPadArt(GameObject pad, int side)
+    {
+        if (pad == null)
+            return;
+
+        if (side == 0 || side == 2)
+            return;
+
+        // only flip the sprites
+        SpriteRenderer[] sprites =
+            pad.GetComponentsInChildren&lt;SpriteRenderer&gt;(
+                true
+            );
+
+        foreach (SpriteRenderer sprite in sprites)
+        {
+            sprite.flipX = !sprite.flipX;
+            sprite.flipY = !sprite.flipY;
+        }
+    }
+
+    // check if wall pads overlap
+    bool PadArtworkOverlaps(GameObject newPad)
+    {
+        Rect newBounds =
+            GetPadVisualBounds(newPad);
+
+        foreach (GameObject existingPad in generatedPads)
+        {
+            if (existingPad == null)
+                continue;
+
+            Rect existingBounds =
+                GetPadVisualBounds(existingPad);
+
+            if (RectsOverlapWithGap(
+                newBounds,
+                existingBounds,
+                wallPadVisualGap
+            ))
+            {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+    // get pad sprite size
+    Rect GetPadVisualBounds(GameObject pad)
+    {
+        SpriteRenderer[] sprites =
+            pad.GetComponentsInChildren&lt;SpriteRenderer&gt;(
+                true
+            );
+
+        Bounds combinedBounds = new Bounds();
+        bool foundBounds = false;
+
+        foreach (SpriteRenderer sprite in sprites)
+        {
+            if (!sprite.enabled ||
+                !sprite.gameObject.activeInHierarchy ||
+                sprite.sprite == null)
+            {
+                continue;
+            }
+
+            if (!foundBounds)
+            {
+                combinedBounds = sprite.bounds;
+                foundBounds = true;
+            }
+            else
+            {
+                combinedBounds.Encapsulate(
+                    sprite.bounds
+                );
+            }
+        }
+
+        // use colliders if no sprite is found
+        if (!foundBounds)
+        {
+            Collider2D[] colliders =
+                pad.GetComponentsInChildren&lt;Collider2D&gt;(
+                    true
+                );
+
+            foreach (Collider2D padCollider in colliders)
+            {
+                if (!padCollider.enabled ||
+                    !padCollider.gameObject.activeInHierarchy)
+                {
+                    continue;
+                }
+
+                if (!foundBounds)
+                {
+                    combinedBounds = padCollider.bounds;
+                    foundBounds = true;
+                }
+                else
+                {
+                    combinedBounds.Encapsulate(
+                        padCollider.bounds
+                    );
+                }
+            }
+        }
+
+        // use default size if needed
+        if (!foundBounds)
+        {
+            Vector3 position =
+                pad.transform.position;
+
+            bool sideways = Mathf.Abs(
+                Mathf.Sin(
+                    pad.transform.eulerAngles.z *
+                    Mathf.Deg2Rad
+                )
+            ) &gt; 0.7f;
+
+            float width =
+                sideways ? 0.5f : 2f;
+
+            float height =
+                sideways ? 2f : 0.5f;
+
+            return Rect.MinMaxRect(
+                position.x - width / 2f,
+                position.y - height / 2f,
+                position.x + width / 2f,
+                position.y + height / 2f
+            );
+        }
+
+        return Rect.MinMaxRect(
+            combinedBounds.min.x,
+            combinedBounds.min.y,
+            combinedBounds.max.x,
+            combinedBounds.max.y
+        );
+    }
+
+    // leave space between wall pads
+    bool RectsOverlapWithGap(
+        Rect a,
+        Rect b,
+        float gap)
+    {
+        gap = Mathf.Max(0f, gap);
+
+        return
+            a.xMin &lt; b.xMax + gap &amp;&amp;
+            a.xMax &gt; b.xMin - gap &amp;&amp;
+            a.yMin &lt; b.yMax + gap &amp;&amp;
+            a.yMax &gt; b.yMin - gap;
+    }
+
+    // spawn enemies for the current room
+    void GenerateEnemies()
+    {
+        if (enemyPrefabs == null ||
+            enemyPrefabs.Length == 0)
+        {
+            Debug.LogWarning(
+                &quot;no enemy prefabs assigned&quot;
+            );
+            return;
+        }
+
+        RoomProgress roomProgress =
+            GetComponent&lt;RoomProgress&gt;();
+
+        int currentRoom = roomProgress != null
+            ? Mathf.Max(
+                1,
+                roomProgress.roomNumber
+            )
+            : 1;
+
+        // only spawn unlocked enemies
+        List&lt;GameObject&gt; validPrefabs =
+            new List&lt;GameObject&gt;();
+
+        foreach (GameObject prefab in enemyPrefabs)
+        {
+            if (prefab == null)
+                continue;
+
+            EnemyHealth enemy =
+                prefab.GetComponent&lt;EnemyHealth&gt;();
+
+            if (enemy == null)
+                continue;
+
+            int minimumRoom = 1;
+
+            switch (enemy.enemyType)
+            {
+                case EnemyHealth.EnemyType.Slime:
+                    minimumRoom = 1;
+                    break;
+
+                case EnemyHealth.EnemyType.Skeleton:
+                    minimumRoom = 5;
+                    break;
+
+                case EnemyHealth.EnemyType.Orc:
+                    minimumRoom = 8;
+                    break;
+
+                case EnemyHealth.EnemyType.ArmoredSkeleton:
+                    minimumRoom = 11;
+                    break;
+
+                case EnemyHealth.EnemyType.ArmoredOrc:
+                    minimumRoom = 14;
+                    break;
+
+                case EnemyHealth.EnemyType.EliteOrc:
+                    minimumRoom = 17;
+                    break;
+
+                default:
+                    minimumRoom = 20;
+                    break;
+            }
+
+            if (currentRoom &lt; minimumRoom)
+                continue;
+
+            validPrefabs.Add(prefab);
+        }
+
+        if (validPrefabs.Count == 0)
+        {
+            Debug.LogWarning(
+                &quot;no enemies unlocked for room &quot; +
+                currentRoom
+            );
+            return;
+        }
+
+        Rect area = GetPlayableArea(
+            wallThickness + 0.7f
+        );
+
+        float marginCorrection =
+            Mathf.Max(0f, wallThickness);
+
+        float minX =
+            area.xMin + marginCorrection;
+
+        float maxX =
+            area.xMax - marginCorrection;
+
+        float minY = area.yMin;
+        float maxY = area.yMax;
+
+        if (minX &gt;= maxX || minY &gt;= maxY)
+        {
+            Debug.LogWarning(
+                &quot;room is too small for enemies&quot;
+            );
+            return;
+        }
+
+        int difficultyTier =
+            Mathf.Max(0, (currentRoom - 2) / 3);
+
+        int enemiesThisRoom = Mathf.Min(
+            startingEnemyCount + difficultyTier,
+            3
+        );
+
+        int spawned = 0;
+
+        Debug.Log(
+            &quot;room &quot; + currentRoom +
+            &quot; spawning &quot; + enemiesThisRoom +
+            &quot; enemies&quot;
+        );
+
+        for (int i = 0; i &lt; enemiesThisRoom; i++)
+        {
+            bool foundPosition = false;
+
+            for (int attempt = 0;
+                 attempt &lt; 150;
+                 attempt++)
+            {
+                Vector2 position = new Vector2(
+                    Random.Range(minX, maxX),
+                    Random.Range(minY, maxY)
+                );
+
+                if (!IsPositionClear(
+                    position,
+                    enemySpacing,
+                    false,
+                    true
+                ))
+                {
+                    continue;
+                }
+
+                SpawnEnemy(position, validPrefabs);
+
+                foundPosition = true;
+                spawned++;
+                break;
+            }
+
+            // try the floor grid if needed
+            if (!foundPosition)
+            {
+                for (float y = minY;
+                     y &lt;= maxY;
+                     y += 0.75f)
+                {
+                    for (float x = minX;
+                         x &lt;= maxX;
+                         x += 0.75f)
+                    {
+                        Vector2 position =
+                            new Vector2(x, y);
+
+                        if (!IsPositionClear(
+                            position,
+                            enemySpacing,
+                            false,
+                            true
+                        ))
+                        {
+                            continue;
+                        }
+
+                        SpawnEnemy(
+                            position,
+                            validPrefabs
+                        );
+
+                        foundPosition = true;
+                        spawned++;
+                        break;
+                    }
+
+                    if (foundPosition)
+                        break;
+                }
+            }
+
+            if (!foundPosition)
+            {
+                Debug.LogWarning(
+                    &quot;couldnt find a spot for enemy &quot; +
+                    (i + 1)
+                );
+            }
+        }
+
+        Debug.Log(
+            &quot;enemies spawned &quot; +
+            spawned + &quot;/&quot; + enemiesThisRoom
+        );
+    }
+
+    // spawn enemy with room scaling
+    void SpawnEnemy(
+        Vector2 position,
+        List&lt;GameObject&gt; validPrefabs)
+    {
+        GameObject prefab = validPrefabs[
+            Random.Range(
+                0,
+                validPrefabs.Count
+            )
+        ];
+
+        GameObject newEnemy = Instantiate(
+            prefab,
+            position,
+            Quaternion.identity,
+            transform
+        );
+
+        RoomProgress roomProgress =
+            GetComponent&lt;RoomProgress&gt;();
+
+        int currentRoom = roomProgress != null
+            ? Mathf.Max(
+                1,
+                roomProgress.roomNumber
+            )
+            : 1;
+
+        EnemyHealth enemyHealth =
+            newEnemy.GetComponent&lt;EnemyHealth&gt;();
+
+        if (enemyHealth != null)
+        {
+            enemyHealth.SetRoomNumber(currentRoom);
+        }
+
+        generatedEnemies.Add(newEnemy);
+        usedPositions.Add(position);
+
+        Debug.Log(
+            &quot;spawned &quot; +
+            newEnemy.name +
+            &quot; at &quot; + position
+        );
+    }
+
+    // check if a spawn spot is clear
+    bool IsPositionClear(
+        Vector2 position,
+        float spacing,
+        bool isWallPad = false,
+        bool skipColliderCheck = false)
+    {
+        float extraSpace =
+            isWallPad ? 1f : 0f;
+
+        if (entrancePoint != null)
+        {
+            if (Vector2.Distance(
+                position,
+                entrancePoint.position
+            ) &lt; entranceClearance + extraSpace)
+            {
+                return false;
+            }
+        }
+
+        if (player != null)
+        {
+            if (Vector2.Distance(
+                position,
+                player.position
+            ) &lt; entranceClearance + extraSpace)
+            {
+                return false;
+            }
+        }
+
+        if (exitPoint != null)
+        {
+            if (Vector2.Distance(
+                position,
+                exitPoint.position
+            ) &lt; exitClearance + extraSpace)
+            {
+                return false;
+            }
+        }
+
+        foreach (Vector2 used in usedPositions)
+        {
+            if (Vector2.Distance(
+                position,
+                used
+            ) &lt; spacing)
+            {
+                return false;
+            }
+        }
+
+        if (!isWallPad &amp;&amp; !skipColliderCheck)
+        {
+            if (Physics2D.OverlapCircle(
+                position,
+                0.7f
+            ) != null)
+            {
+                return false;
+            }
+        }
+
+        return true;
+    }
+
+    // remove old pads
+    void ClearGeneratedPads()
+    {
+        foreach (GameObject pad in generatedPads)
+        {
+            if (pad != null)
+            {
+                pad.SetActive(false);
+                Destroy(pad);
+            }
+        }
+
+        generatedPads.Clear();
+    }
+
+    // remove old enemies
+    void ClearGeneratedEnemies()
+    {
+        foreach (GameObject enemy in generatedEnemies)
+        {
+            if (enemy != null)
+            {
+                enemy.SetActive(false);
+                Destroy(enemy);
+            }
+        }
+
+        generatedEnemies.Clear();
+    }
+}
+</code></pre>
+              </div>
+            </details>
+          </section>
+          <section class="system-card">
+            <h3>Enemy health and difficulty</h3>
+            <p>This script manages enemy health, damage scaling, and what happens when an enemy is defeated. It updates the room’s kill count, triggers loot drops, and plays the enemy’s death animation.</p>
+            <p class="source-methods"><code>CalculateStats</code> · <code>TakeDamage</code> · <code>Die</code></p>
+            
+            <details class="source-details">
+              <summary>View EnemyHealth.cs</summary>
+              <div class="code-wrap">
+                <a class="project-link source-download" href="../assets/code/doinking-dungeons/EnemyHealth.cs" download>Download EnemyHealth.cs</a>
+                <pre tabindex="0" aria-label="EnemyHealth.cs source code"><code>
+using UnityEngine;
+
+public class EnemyHealth : MonoBehaviour
+{
+    public enum EnemyType
+    {
+        Slime,
+        Skeleton,
+        ArmoredSkeleton,
+        Orc,
+        ArmoredOrc,
+        EliteOrc,
+        Demon,
+        SmallBloodMonster,
+        BloodMonster,
+        Hellhound,
+        LavaSlime,
+        EyeballMonster,
+        FireSkull,
+        HellBat,
+        OrcRider,
+        Necromancer,
+        BlackKnight,
+        FlameGolem
+    }
+
+    [Header(&quot;Enemy Settings&quot;)]
+    public EnemyType enemyType = EnemyType.Slime;
+    public int baseHealth = 2;
+    public int contactDamage = 1;
+
+    [Header(&quot;Difficulty Scaling&quot;)]
+    public int roomNumber = 1;
+    public float healthIncreasePerRoom = 0.15f;
+
+    [Header(&quot;Damage Scaling&quot;)]
+    public int damageIncreaseEveryTiers = 2;
+    public int damageIncreaseAmount = 1;
+
+    [Header(&quot;Enemy Defense&quot;)]
+    [Range(0, 95)]
+    public int enemyDodgeChance = 5;
+
+    [Header(&quot;Collision Settings&quot;)]
+    public float minHitSpeed = 1f;
+    public float hitCooldown = 0.3f;
+
+    [Header(&quot;Slime Healing&quot;)]
+    [Range(0, 100)]
+    public int slimeHealChance = 20;
+    public int slimeHealAmount = 1;
+
+    [Header(&quot;Enemy Animations&quot;)]
+    public Animator enemyAnimator;
+
+    public float deathAnimationDuration = 0.6f;
+
+    private int currentHealth;
+    private int maxHealth;
+    private int scaledContactDamage;
+
+    private float nextHitTime;
+    private bool isDead;
+
+    public int ScaledContactDamage =&gt;
+        scaledContactDamage;
+
+    public int CurrentHealth =&gt;
+        currentHealth;
+
+    public int MaxHealth =&gt;
+        maxHealth;
+
+    public bool IsDead =&gt;
+        isDead;
+
+    void Awake()
+    {
+        // Find animator
+        if (enemyAnimator == null)
+        {
+            enemyAnimator =
+                GetComponentInChildren&lt;Animator&gt;(true);
+        }
+
+        CalculateStats();
+    }
+
+    // Enemy difficulty scaling
+    void CalculateStats()
+    {
+        int room = Mathf.Max(1, roomNumber);
+
+        int difficultyTier = (room - 1) / 3;
+
+        float healthMultiplier =
+            1f +
+            difficultyTier *
+            Mathf.Max(0f, healthIncreasePerRoom);
+
+        // Smooth health scaling
+        maxHealth = Mathf.Max(
+            1,
+            Mathf.RoundToInt(
+                baseHealth * healthMultiplier
+            )
+        );
+
+        currentHealth = maxHealth;
+
+        int damageIncreases =
+            difficultyTier /
+            Mathf.Max(1, damageIncreaseEveryTiers);
+
+        scaledContactDamage =
+            Mathf.Max(1, contactDamage) +
+            damageIncreases *
+            Mathf.Max(0, damageIncreaseAmount);
+
+        isDead = false;
+        nextHitTime = 0f;
+
+        Debug.Log(
+            enemyType +
+            &quot; | Room: &quot; + room +
+            &quot; | HP: &quot; + currentHealth +
+            &quot; | Damage: &quot; + scaledContactDamage
+        );
+    }
+
+    // Set room difficulty
+    public void SetRoomNumber(int newRoomNumber)
+    {
+        roomNumber = Mathf.Max(
+            1,
+            newRoomNumber
+        );
+
+        CalculateStats();
+    }
+
+    // Player collision
+    void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (isDead || Time.time &lt; nextHitTime)
+            return;
+
+        PlayerLauncher launcher =
+            collision.gameObject.GetComponent&lt;PlayerLauncher&gt;();
+
+        if (launcher == null)
+            return;
+
+        float hitSpeed =
+            collision.relativeVelocity.magnitude;
+
+        if (hitSpeed &lt; minHitSpeed)
+            return;
+
+        PlayerCombat playerCombat =
+            collision.gameObject.GetComponent&lt;PlayerCombat&gt;();
+
+        if (playerCombat == null)
+        {
+            Debug.LogWarning(
+                &quot;PlayerCombat is missing from the Player GameObject!&quot;
+            );
+            return;
+        }
+
+        nextHitTime = Time.time + hitCooldown;
+
+        playerCombat.ResolveCollision(this);
+    }
+
+    // Take damage
+    public void TakeDamage(
+        int damage,
+        PlayerHealth attackingPlayer = null)
+    {
+        if (isDead || damage &lt;= 0)
+            return;
+
+        currentHealth = Mathf.Max(
+            0,
+            currentHealth - damage
+        );
+
+        Debug.Log(
+            enemyType + &quot; HP: &quot; +
+            currentHealth + &quot;/&quot; + maxHealth
+        );
+
+        if (currentHealth &lt;= 0)
+        {
+            Die(attackingPlayer);
+        }
+        else
+        {
+            if (enemyAnimator != null)
+            {
+                enemyAnimator.SetTrigger(&quot;Hurt&quot;);
+            }
+
+            Debug.Log(enemyType + &quot; hurt animation!&quot;);
+        }
+    }
+
+    // Enemy death
+    void Die(PlayerHealth attackingPlayer)
+    {
+        if (isDead)
+            return;
+
+        isDead = true;
+
+        Debug.Log(enemyType + &quot; defeated!&quot;);
+
+        // Track kills
+        RoomProgress roomProgress =
+            FindFirstObjectByType&lt;RoomProgress&gt;();
+
+        if (roomProgress != null)
+        {
+            roomProgress.RegisterEnemyKill();
+        }
+        else
+        {
+            Debug.LogWarning(
+                &quot;RoomProgress not found! Kill was not recorded.&quot;
+            );
+        }
+
+        // Drop loot
+        EnemyLootDrop lootDrop =
+            GetComponent&lt;EnemyLootDrop&gt;();
+
+        if (lootDrop != null)
+        {
+            Debug.Log(&quot;Loot drop system found!&quot;);
+            lootDrop.DropLoot();
+        }
+        else
+        {
+            Debug.LogWarning(
+                &quot;EnemyLootDrop is missing!&quot;
+            );
+        }
+
+        // Slime healing
+        if (enemyType == EnemyType.Slime &amp;&amp;
+            attackingPlayer != null)
+        {
+            int healRoll = Random.Range(1, 101);
+
+            if (healRoll &lt;= slimeHealChance)
+            {
+                attackingPlayer.Heal(
+                    slimeHealAmount
+                );
+
+                Debug.Log(&quot;Slime healing triggered!&quot;);
+            }
+        }
+
+        PlayDeathAnimation();
+    }
+
+    // Play death animation
+    void PlayDeathAnimation()
+    {
+        if (enemyAnimator == null)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        enemyAnimator.ResetTrigger(&quot;Hurt&quot;);
+        enemyAnimator.SetTrigger(&quot;Die&quot;);
+
+        float duration =
+            Mathf.Max(0.05f, deathAnimationDuration);
+
+        // Keep visual after enemy dies
+        if (enemyAnimator.transform != transform)
+        {
+            Transform visual =
+                enemyAnimator.transform;
+
+            visual.SetParent(null, true);
+
+            // Disable visual collisions
+            Collider2D[] visualColliders =
+                visual.GetComponentsInChildren&lt;Collider2D&gt;();
+
+            foreach (Collider2D col in visualColliders)
+            {
+                col.enabled = false;
+            }
+
+            Destroy(visual.gameObject, duration);
+
+            Destroy(gameObject);
+
+            Debug.Log(&quot;enemy death animation playing!&quot;);
+            return;
+        }
+
+        // Root animator fallback
+        Collider2D[] enemyColliders =
+            GetComponentsInChildren&lt;Collider2D&gt;();
+
+        foreach (Collider2D col in enemyColliders)
+        {
+            col.enabled = false;
+        }
+
+        Destroy(gameObject, duration);
+    }
+}
+</code></pre>
+              </div>
+            </details>
+          </section>
+          <section class="system-card">
+            <h3>Loot drops</h3>
+            <p>This script chooses currency drops using weighted chances, handles separate Ability Coin drops, and gives the loot a small physics-based pop when it spawns.</p>
+            <p class="source-methods"><code>DropLoot</code> · <code>ChooseLoot</code> · <code>SpawnLootWithPop</code></p>
+            <figure class="game-shot loot-detail">
+              <a href="../assets/images/doinking-dungeons/loot-detail.webp" target="_blank" rel="noopener" aria-label="Loot detail — open full-size screenshot in a new tab"><img src="../assets/images/doinking-dungeons/loot-detail.webp" alt="Close-up of the player and a diamond pickup on the dungeon floor." width="358" height="252" loading="lazy" decoding="async"></a>
+              <figcaption><strong>Loot detail</strong><p>A close-up of a loot drop during gameplay.</p></figcaption>
+            </figure>
+            <details class="source-details">
+              <summary>View EnemyLootDrop.cs</summary>
+              <div class="code-wrap">
+                <a class="project-link source-download" href="../assets/code/doinking-dungeons/EnemyLootDrop.cs" download>Download EnemyLootDrop.cs</a>
+                <pre tabindex="0" aria-label="EnemyLootDrop.cs source code"><code>
+using UnityEngine;
+
+public class EnemyLootDrop : MonoBehaviour
+{
+    [Header(&quot;Loot Prefabs&quot;)]
+    public GameObject silverCoin;
+    public GameObject goldCoin;
+    public GameObject emerald;
+    public GameObject diamond;
+
+    [Header(&quot;Drop Amount&quot;)]
+    public int minDrops = 1;
+    public int maxDrops = 3;
+
+    [Header(&quot;Loot Rarity Weights&quot;)]
+    public int silverWeight = 70;
+    public int goldWeight = 25;
+    public int emeraldWeight = 4;
+    public int diamondWeight = 1;
+
+    [Header(&quot;Pop Out Settings&quot;)]
+    public float minPopSpeed = 2f;
+    public float maxPopSpeed = 5f;
+    public float lootDamping = 8f;
+
+    // ========================================
+    // ABILITY COIN SETTINGS
+    // ========================================
+
+    [Header(&quot;Ability Coin Drops&quot;)]
+    public GameObject abilityCoinPrefab;
+
+    [Range(0f, 100f)]
+    public float baseAbilityCoinChance = 10f;
+
+    [Range(0f, 100f)]
+    public float maximumAbilityCoinChance = 30f;
+
+    // ========================================
+    // DROP LOOT WHEN ENEMY DIES
+    // ========================================
+
+    public void DropLoot()
+    {
+        int amount = Random.Range(
+            Mathf.Max(0, minDrops),
+            Mathf.Max(0, maxDrops) + 1
+        );
+
+        // Drop normal currency.
+        for (int i = 0; i &lt; amount; i++)
+        {
+            GameObject lootPrefab = ChooseLoot();
+
+            if (lootPrefab == null)
+                continue;
+
+            SpawnLootWithPop(lootPrefab);
+        }
+
+        // Ability Coins roll separately,
+        // so normal loot is not affected.
+        TryDropAbilityCoin();
+    }
+
+    // ========================================
+    // ABILITY COIN DROP CHANCE
+    // ========================================
+
+    void TryDropAbilityCoin()
+    {
+        float luckBonus = 0f;
+
+        // Find the player&#x27;s inventory.
+        PlayerItemInventory inventory =
+            FindFirstObjectByType&lt;PlayerItemInventory&gt;();
+
+        if (inventory != null)
+        {
+            // GetLuckBonus returns percentage
+            // points, such as 4 for +4%.
+            luckBonus = inventory.GetLuckBonus();
+        }
+
+        float finalChance = Mathf.Clamp(
+            baseAbilityCoinChance + luckBonus,
+            0f,
+            maximumAbilityCoinChance
+        );
+
+        float roll = Random.Range(0f, 100f);
+
+        Debug.Log(
+            &quot;Ability Coin Roll: &quot; +
+            roll.ToString(&quot;F1&quot;) +
+            &quot; | Drop Chance: &quot; +
+            finalChance.ToString(&quot;F1&quot;) + &quot;%&quot;
+        );
+
+        // Failed the drop roll.
+        if (roll &gt;= finalChance)
+            return;
+
+        // Make sure a prefab was assigned.
+        if (abilityCoinPrefab == null)
+        {
+            Debug.LogWarning(
+                &quot;Ability Coin drop succeeded, &quot; +
+                &quot;but no Ability Coin prefab &quot; +
+                &quot;is assigned!&quot;
+            );
+
+            return;
+        }
+
+        SpawnLootWithPop(abilityCoinPrefab);
+
+        Debug.Log(
+            &quot;ABILITY COIN DROPPED!&quot;
+        );
+    }
+
+    // ========================================
+    // SPAWN LOOT WITH POP-OUT PHYSICS
+    // ========================================
+
+    void SpawnLootWithPop(GameObject lootPrefab)
+    {
+        if (lootPrefab == null)
+            return;
+
+        GameObject loot = Instantiate(
+            lootPrefab,
+            transform.position,
+            Quaternion.identity
+        );
+
+        Rigidbody2D rb =
+            loot.GetComponent&lt;Rigidbody2D&gt;();
+
+        if (rb == null)
+        {
+            rb = loot.AddComponent&lt;Rigidbody2D&gt;();
+        }
+
+        rb.bodyType = RigidbodyType2D.Dynamic;
+        rb.gravityScale = 0f;
+        rb.linearDamping = lootDamping;
+        rb.freezeRotation = true;
+
+        // Random outward direction.
+        Vector2 direction =
+            Random.insideUnitCircle.normalized;
+
+        if (direction.sqrMagnitude &lt; 0.001f)
+        {
+            direction = Vector2.up;
+        }
+
+        float speed = Random.Range(
+            minPopSpeed,
+            maxPopSpeed
+        );
+
+        // Pop out from the defeated enemy.
+        rb.linearVelocity = direction * speed;
+    }
+
+    // ========================================
+    // NORMAL LOOT RARITY
+    // ========================================
+
+    GameObject ChooseLoot()
+    {
+        int silver = silverCoin != null
+            ? Mathf.Max(0, silverWeight)
+            : 0;
+
+        int gold = goldCoin != null
+            ? Mathf.Max(0, goldWeight)
+            : 0;
+
+        int green = emerald != null
+            ? Mathf.Max(0, emeraldWeight)
+            : 0;
+
+        int blue = diamond != null
+            ? Mathf.Max(0, diamondWeight)
+            : 0;
+
+        int total = silver + gold + green + blue;
+
+        if (total &lt;= 0)
+            return null;
+
+        int roll = Random.Range(0, total);
+
+        if (roll &lt; silver)
+            return silverCoin;
+
+        roll -= silver;
+
+        if (roll &lt; gold)
+            return goldCoin;
+
+        roll -= gold;
+
+        if (roll &lt; green)
+            return emerald;
+
+        return diamond;
+    }
+}
+</code></pre>
+              </div>
+            </details>
+          </section>
+          <section class="system-card">
+            <h3>Character stats and progression</h3>
+            <p>This script sets starting stats for each class and handles stat upgrades using Ability Coins. It checks the upgrade cost and stat limit, increases the cost after each purchase, and resets training at the start of a new run.</p>
+            <p class="source-methods"><code>SetClassStartingStats</code> · <code>TryTrain</code> · <code>ResetForNewRun</code></p>
+            
+            <details class="source-details">
+              <summary>View PlayerTrainingStats.cs</summary>
+              <div class="code-wrap">
+                <a class="project-link source-download" href="../assets/code/doinking-dungeons/PlayerTrainingStats.cs" download>Download PlayerTrainingStats.cs</a>
+                <pre tabindex="0" aria-label="PlayerTrainingStats.cs source code"><code>
+using UnityEngine;
+
+public enum TrainingStat
+{
+    Strength,
+    Dexterity,
+    Constitution,
+    Intelligence,
+    Wisdom,
+    Charisma,
+    Endurance
+}
+
+public enum PlayerClass
+{
+    Rogue,
+    Mage,
+    Paladin
+}
+
+// load stats before other player scripts
+[DefaultExecutionOrder(-100)]
+public class PlayerTrainingStats : MonoBehaviour
+{
+    private const string SelectedClassKey = &quot;DND_SelectedClass&quot;;
+
+    [Header(&quot;Character Class&quot;)]
+    public PlayerClass selectedClass = PlayerClass.Rogue;
+
+    [Header(&quot;Ability Coins&quot;)]
+    public int abilityCoins = 0;
+    public int trainingCost = 1;
+
+    [Header(&quot;Player Stats&quot;)]
+    public int strength = 10;
+    public int dexterity = 10;
+    public int constitution = 10;
+    public int intelligence = 10;
+    public int wisdom = 10;
+    public int charisma = 10;
+    public int endurance = 10;
+
+    [Header(&quot;Stat Settings&quot;)]
+    public int maxStat = 20;
+
+    void Awake()
+    {
+        // load selected class and reset stats
+        LoadSelectedClass();
+        ResetForNewRun();
+    }
+
+    // get the class picked in character selection
+    private void LoadSelectedClass()
+    {
+        int savedClass = PlayerPrefs.GetInt(
+            SelectedClassKey,
+            (int)selectedClass
+        );
+
+        // check if the saved class is valid
+        if (savedClass &lt; 0 || savedClass &gt; 2)
+        {
+            Debug.LogWarning(
+                &quot;Invalid saved class. Using Rogue.&quot;
+            );
+
+            savedClass = 0;
+        }
+
+        selectedClass = (PlayerClass)savedClass;
+
+        Debug.Log(
+            &quot;Character Selection loaded: &quot; + selectedClass
+        );
+    }
+
+    // set starting stats for each class
+    public void SetClassStartingStats()
+    {
+        switch (selectedClass)
+        {
+            case PlayerClass.Rogue:
+                strength = 12;
+                dexterity = 15;
+                constitution = 13;
+                intelligence = 14;
+                wisdom = 10;
+                charisma = 8;
+                endurance = 10;
+                break;
+
+            case PlayerClass.Mage:
+                strength = 8;
+                dexterity = 12;
+                constitution = 13;
+                intelligence = 15;
+                wisdom = 14;
+                charisma = 10;
+                endurance = 10;
+                break;
+
+            case PlayerClass.Paladin:
+                strength = 15;
+                dexterity = 10;
+                constitution = 13;
+                intelligence = 8;
+                wisdom = 12;
+                charisma = 14;
+                endurance = 10;
+                break;
+        }
+
+        Debug.Log(
+            selectedClass + &quot; starting stats loaded!&quot;
+        );
+    }
+
+    // get a stat value
+    public int GetStat(TrainingStat stat)
+    {
+        switch (stat)
+        {
+            case TrainingStat.Strength:
+                return strength;
+
+            case TrainingStat.Dexterity:
+                return dexterity;
+
+            case TrainingStat.Constitution:
+                return constitution;
+
+            case TrainingStat.Intelligence:
+                return intelligence;
+
+            case TrainingStat.Wisdom:
+                return wisdom;
+
+            case TrainingStat.Charisma:
+                return charisma;
+
+            case TrainingStat.Endurance:
+                return endurance;
+
+            default:
+                return 0;
+        }
+    }
+
+    // upgrade stats with ability coins
+    public bool TryTrain(
+        TrainingStat stat,
+        out string message)
+    {
+        if (GetStat(stat) &gt;= maxStat)
+        {
+            message = &quot;That stat is already maxed out!&quot;;
+            return false;
+        }
+
+        if (abilityCoins &lt; trainingCost)
+        {
+            message = &quot;Not enough Ability Coins!&quot;;
+            return false;
+        }
+
+        int costPaid = trainingCost;
+
+        abilityCoins -= costPaid;
+
+        switch (stat)
+        {
+            case TrainingStat.Strength:
+                strength++;
+                break;
+
+            case TrainingStat.Dexterity:
+                dexterity++;
+                break;
+
+            case TrainingStat.Constitution:
+                constitution++;
+                break;
+
+            case TrainingStat.Intelligence:
+                intelligence++;
+                break;
+
+            case TrainingStat.Wisdom:
+                wisdom++;
+                break;
+
+            case TrainingStat.Charisma:
+                charisma++;
+                break;
+
+            case TrainingStat.Endurance:
+                endurance++;
+                break;
+        }
+
+        // increase the next training cost
+        trainingCost = Mathf.CeilToInt(
+            trainingCost * 1.35f
+        );
+
+        message =
+            stat + &quot; increased to &quot; +
+            GetStat(stat) + &quot;!&quot;;
+
+        Debug.Log(
+            message +
+            &quot; Cost: &quot; + costPaid +
+            &quot; | Next Cost: &quot; + trainingCost +
+            &quot; | Ability Coins Left: &quot; + abilityCoins
+        );
+
+        return true;
+    }
+
+    // add ability coins
+    public void AddAbilityCoins(int amount)
+    {
+        if (amount &lt;= 0)
+            return;
+
+        abilityCoins += amount;
+
+        Debug.Log(
+            &quot;Ability Coins: &quot; + abilityCoins
+        );
+    }
+
+    // reset stats for a new run
+    public void ResetForNewRun()
+    {
+        abilityCoins = 0;
+        trainingCost = 1;
+
+        SetClassStartingStats();
+
+        Debug.Log(
+            selectedClass +
+            &quot; training stats reset for new run!&quot;
+        );
+    }
+
+    // get jewelry bonuses for stats
+    public float GetJewelryMultiplier(
+        TrainingStat stat)
+    {
+        PlayerItemInventory inventory =
+            GetComponent&lt;PlayerItemInventory&gt;();
+
+        if (inventory == null)
+            return 1f;
+
+        ShopEffect effect;
+
+        switch (stat)
+        {
+            case TrainingStat.Strength:
+                effect = ShopEffect.StrengthMultiplier;
+                break;
+
+            case TrainingStat.Dexterity:
+                effect = ShopEffect.DexterityMultiplier;
+                break;
+
+            case TrainingStat.Constitution:
+                effect = ShopEffect.ConstitutionMultiplier;
+                break;
+
+            case TrainingStat.Intelligence:
+                effect = ShopEffect.IntelligenceMultiplier;
+                break;
+
+            case TrainingStat.Wisdom:
+                effect = ShopEffect.WisdomMultiplier;
+                break;
+
+            case TrainingStat.Charisma:
+                effect = ShopEffect.CharismaMultiplier;
+                break;
+
+            default:
+                return 1f;
+        }
+
+        return inventory.GetStatMultiplier(effect);
+    }
+
+    // keep this for older scripts
+    public int GetEffectiveStat(
+        TrainingStat stat)
+    {
+        return GetStat(stat);
+    }
+
+    // test giving ability coins
+    [ContextMenu(&quot;TEST - Give 5 Ability Coins&quot;)]
+    private void TestCoins()
+    {
+        AddAbilityCoins(5);
+    }
+
+    // test stats and jewelry bonuses
+    [ContextMenu(&quot;TEST - Show Stats and Jewelry&quot;)]
+    private void TestStats()
+    {
+        foreach (
+            TrainingStat stat in
+            System.Enum.GetValues(typeof(TrainingStat))
+        )
+        {
+            Debug.Log(
+                stat + &quot;: &quot; +
+                GetStat(stat) +
+                &quot; | Jewelry x&quot; +
+                GetJewelryMultiplier(stat).ToString(&quot;F2&quot;)
+            );
+        }
+    }
+}
+</code></pre>
+              </div>
+            </details>
+          </section>
+        </section>
+        <section id="challenges" class="glass docs-panel"><h2>Challenges &amp; lessons</h2><p>One of the hardest parts was procedural dungeon generation. I had to make sure the room layout, enemies, and obstacles all worked with the physics. I also spent time getting the combat system, shop, and character progression to work together.</p></section>
+      </article>
+    </div>
+    </main>
+<footer>
+  <div class="container footer-inner">
+    <a class="logo" href="../index.html#home" aria-label="Taija Martinez – home"><span class="bracket">&lt;</span>TM<span class="bracket">&gt;</span></a>
+    <p>Taija Martinez | Portfolio</p>
+    <div class="footer-links">
+      <!-- Add verified professional profile links here when available. -->
+      <a href="../index.html#contact">Contact</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

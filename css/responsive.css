@@ -1,0 +1,44 @@
+/* Breakpoints change layout rather than shrinking desktop content. */
+@media (max-width: 900px) {
+  .desktop-nav a { padding-inline: .55rem; font-size: .75rem; }
+  .hero-grid { gap: 2rem; }
+  .skill-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .education-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .edu-card.wide { grid-column: span 1; }
+  .approach { grid-template-columns: 1fr; }
+}
+@media (max-width: 720px) {
+  :root { --header-height: 76px; }
+  .container { width: calc(100% - 2rem); }
+  .site-header { top: 0; padding: .65rem 0; background: var(--glass); backdrop-filter: blur(16px); border-bottom: 1px solid var(--soft-line); }
+  .desktop-nav { display: none; }
+  .mobile-nav { display: flex; position: fixed; z-index: 60; bottom: max(.65rem,env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%); width: min(calc(100% - 1.5rem), 440px); border-radius: 24px; padding: .35rem; justify-content: space-around; gap: .1rem; }
+  .mobile-nav a { flex: 1; display: grid; place-content: center; gap: .2rem; min-height: 48px; border-radius: 17px; font-size: .63rem; color: var(--muted); text-align: center; line-height: 1.2; }
+  .mobile-nav a.active { color: var(--accent); background: rgba(23,107,112,.18); }
+  .hero { min-height: 0; padding-top: 7rem; padding-bottom: 3rem; }
+  .hero-grid,.contact-grid { grid-template-columns: 1fr; }
+  .project-grid { grid-template-columns: 1fr; }
+  .project-card.featured,.project-card.compact { grid-column: auto; }
+  .timeline { padding-left: 1.25rem; }
+  .timeline article::before { left: -1.68rem; }
+  .skill-grid { grid-template-columns: 1fr; }
+  .education-grid { grid-template-columns: 1fr; }
+  .edu-card { padding: 1rem; }
+  .docs { padding-top: 6rem; }
+  .docs-grid { grid-template-columns: 1fr; }
+  .docs-sidebar { position: static; }
+  footer { padding-bottom: 6.5rem; }
+}
+@media (max-width: 340px) {
+  .container { width: calc(100% - 1.25rem); }
+  .education-grid { grid-template-columns: 1fr; }
+  .edu-card.wide { grid-column: auto; }
+  .button { padding-inline: .8rem; }
+}
+
+@media (max-width: 720px) {
+  .hero-grid, .docs-grid { grid-template-columns: minmax(0, 1fr); }
+  .game-gallery { grid-template-columns: minmax(0, 1fr); }
+  .source-details .code-wrap { padding: .75rem; }
+  .source-details pre { max-height: 22rem; padding: .75rem; }
+}

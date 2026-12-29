@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" id="top">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Personal portfolio of Taija Martinez, software and game developer.">
+  <title>Software &amp; Game Developer | Taija Martinez</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <!-- Prevent a flash of the wrong theme before styles load. -->
+  <script>try { const t=localStorage.getItem('portfolio-theme'); if(t==='light'||t==='dark')document.documentElement.dataset.theme=t; } catch {}</script>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script defer src="js/theme.js"></script>
+  <script defer src="js/navigation.js"></script>
+  <script defer src="js/animations.js"></script>
+  <script defer src="js/contact.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#home" aria-label="Taija Martinez – home"><span class="bracket">&lt;</span>TM<span class="bracket">&gt;</span></a>
+    <nav class="desktop-nav glass" aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+    <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch to light mode"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 4 9 9 0 1 0 20 15Z"/></svg></button>
+  </div>
+</header>
+<nav class="mobile-nav glass" aria-label="Mobile navigation"><a href="#home"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-7 9 7v10h-6v-6H9v6H3z"/></svg><span>Home</span></a><a href="#about"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M5 21v-3a7 7 0 0 1 14 0v3"/></svg><span>About</span></a><a href="#projects"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Projects</span></a><a href="#contact"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 6l9 7 9-7"/></svg><span>Contact</span></a></nav>
+<main id="main-content">
+<section id="home" class="hero container">
+ <div class="hero-grid">
+  <div class="hero-copy">
+   <h1>Taija <span class="accent">Martinez</span></h1>
+   <p class="hero-role" id="role-text">Software &amp; Game Developer</p>
+   <p class="intro">I'm a software developer who enjoys making games, solving problems, and learning new ways to program. I like figuring out how things work and finding the best way to build them.</p>
+   <div class="actions"><a class="button" href="#projects">View projects</a><a class="button secondary" href="#about">About me</a></div>
+  </div>
+  <article class="glass spotlight tilt-card" aria-label="Featured project">
+   <a class="spotlight-image" href="projects/doinking-dungeons.html#gallery" aria-label="View Doinking &amp; Dungeons gameplay screenshots"><img src="assets/images/doinking-dungeons/dungeon-gameplay.webp" alt="Dungeon room showing the aiming dots, player, slime, treasure chest, colored pads and health and stamina bars." width="1916" height="1079"></a>
+   <div class="spotlight-info">
+    <p class="eyebrow">Featured project</p>
+    <h2>Doinking &amp; Dungeons</h2>
+    <p>A 2D dungeon crawler I developed for my capstone. It combines pinball movement with roguelike gameplay and RPG mechanics.</p>
+    <div class="tag-list"><span class="tag">Unity</span><span class="tag">C#</span></div>
+    <a class="project-link" href="projects/doinking-dungeons.html">View project ↗</a>
+   </div>
+  </article>
+ </div>
+</section>
+<section id="about" class="section container">
+ <div class="section-heading reveal">
+  <h2>My development journey</h2>
+  <p>I've been interested in programming since I was young, mostly because of my love of video games and puzzles.</p>
+ </div>
+ <div class="timeline">
+  <article class="glass reveal">
+   <h3>Getting interested in code</h3>
+   <p>I grew up playing games like Minecraft and The Sims. When I learned about mods and saw how changing scripts could change a game, I wanted to know how the code worked.</p>
+  </article>
+  <article class="glass reveal">
+   <h3>Learning on my own</h3>
+   <p>I started learning to code around age thirteen. At first I changed scripts in existing mods, and eventually I started making small Minecraft mods of my own.</p>
+  </article>
+  <article class="glass reveal">
+   <h3>Getting my GED</h3>
+   <p>Moving around a lot made it difficult for me to attend school growing up. I worked in a warehouse to help support my family, and later decided to continue my education. I studied for my GED at Weber Adult Education for about a month and passed every exam on my first try.</p>
+  </article>
+  <article class="glass reveal">
+   <h3>Studying software development</h3>
+   <p>I started at Ogden-Weber Technical College in September 2025 to get used to being in school again and learn more about software development. I received a full technical education scholarship.</p>
+  </article>
+  <article class="glass reveal">
+   <h3>Continuing my education</h3>
+   <p>I plan to attend Weber State University in fall 2027 to pursue an associate degree, with the goal of eventually earning my bachelor's degree in Computer Science.</p>
+  </article>
+ </div>
+
+ <!-- This divider separates the personal timeline from my problem-solving approach. -->
+ <div class="problem-solving reveal" aria-labelledby="problem-solving-title">
+  <div class="section-heading problem-heading">
+   <h2 id="problem-solving-title">How I solve problems</h2>
+   <p>Programming feels like solving a puzzle to me. This is how I usually work through a problem.</p>
+  </div>
+  <div class="approach">
+   <article class="glass"><h3>Research</h3><p>I start by looking at how other people have solved similar problems and comparing their methods.</p></article>
+   <article class="glass"><h3>Break it down</h3><p>If I can't find a solution, I break the problem into smaller parts and test different ways to solve each one.</p></article>
+   <article class="glass"><h3>Find what works best</h3><p>I choose the approach that works best and is most efficient. If I learn a better way later, I'm open to changing it.</p></article>
+  </div>
+ </div>
+</section>
+<section id="projects" class="section container">
+ <div class="section-heading reveal"><h2>Projects</h2></div>
+ <div class="project-grid">
+  <article class="glass project-card featured reveal tilt-card">
+   <span class="status completed">Completed</span>
+   <h3>Doinking &amp; Dungeons</h3>
+   <p>My Unity capstone project, a 2D dungeon crawler that uses pinball physics, dice-based combat, procedural rooms, and character upgrades.</p>
+   <div class="tag-list"><span class="tag">Unity</span><span class="tag">C#</span></div>
+   <a class="project-link" href="projects/doinking-dungeons.html">View project ↗</a>
+  </article>
+  <article class="glass project-card compact reveal tilt-card">
+   <span class="status">In development</span>
+   <h3>Sweet Nightmares</h3>
+   <p>A 3D game I'm working on that combines running a bakery with exploration and expeditions.</p>
+   <div class="tag-list"><span class="tag">Unity</span><span class="tag">Game design</span></div>
+   <a class="project-link" href="projects/sweet-nightmares.html">View project ↗</a>
+  </article>
+ </div>
+</section>
+<section id="skills" class="section container">
+ <div class="section-heading reveal"><h2>Technical skills</h2><p>Languages, tools, and technologies I've used or studied.</p></div>
+ <div class="skill-grid">
+  <article class="glass skill-card reveal">
+   <h3>Programming languages</h3>
+   <div class="tag-list"><span class="tag">C#</span><span class="tag">JavaScript</span><span class="tag">Java</span><span class="tag">Lua</span></div>
+  </article>
+  <article class="glass skill-card reveal">
+   <h3>Frontend development</h3>
+   <div class="tag-list"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Bootstrap</span><span class="tag">Figma</span></div>
+  </article>
+  <article class="glass skill-card reveal">
+   <h3>Backend &amp; databases</h3>
+   <div class="tag-list"><span class="tag">SQL</span><span class="tag">Database development</span><span class="tag">MySQL</span><span class="tag">SQL Server</span><span class="tag">Swagger / OpenAPI</span></div>
+  </article>
+  <article class="glass skill-card reveal">
+   <h3>Game development</h3>
+   <div class="tag-list"><span class="tag">Unity</span><span class="tag">Roblox Studio</span><span class="tag">Godot</span><span class="tag">Unreal Engine</span></div>
+  </article>
+  <article class="glass skill-card reveal">
+   <h3>Development &amp; planning</h3>
+   <div class="tag-list"><span class="tag">Visual Studio</span><span class="tag">VS Code</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Trello</span><span class="tag">Windows Forms</span></div>
+  </article>
+  <article class="glass skill-card reveal">
+   <h3>Design &amp; creative tools</h3>
+   <div class="tag-list"><span class="tag">Blender</span><span class="tag">Canva</span><span class="tag">Aseprite</span></div>
+  </article>
+ </div>
+</section>
+<section id="education" class="section container">
+ <div class="section-heading reveal"><h2>Education &amp; achievements</h2></div>
+ <div class="education-grid">
+  <article class="glass edu-card wide reveal">
+   <h3>Ogden-Weber Technical College</h3>
+   <p>Software Development</p>
+   <p class="small">September 2025 – January 8, 2027 (expected)</p>
+   <p>Coursework includes programming, web development, databases, APIs, and project planning.</p>
+  </article>
+  <article class="glass edu-card wide reveal">
+   <h3>Full technical education scholarship</h3>
+   <p>Scholarship recipient at OTECH.</p>
+  </article>
+  <article class="glass edu-card wide reveal">
+   <h3>Weber Adult Education</h3>
+   <p>GED</p>
+   <p>Passed all exams on my first try after about one month of preparation.</p>
+  </article>
+  <article class="glass edu-card wide reveal">
+   <h3>Weber State University</h3>
+   <p class="small">Planned · Fall 2027</p>
+   <p>Associate degree, with the goal of earning a bachelor's degree in Computer Science.</p>
+  </article>
+ </div>
+</section>
+<section id="contact" class="section container">
+ <div class="contact-grid">
+  <div class="contact-copy reveal"><h2>Contact</h2><p class="small" id="contact-note">Send me a message directly through this form. It will be sent securely using Web3Forms; no email app is needed.</p><div id="professional-links" class="actions"></div></div>
+  <form class="glass contact-form reveal" id="contact-form">
+   <div class="field"><label for="sender-name">Name</label><input id="sender-name" name="name" autocomplete="name" required maxlength="100"></div>
+   <div class="field"><label for="sender-email">Email</label><input id="sender-email" name="email" type="email" autocomplete="email" required maxlength="200"></div>
+   <div class="field"><label for="subject">Subject</label><input id="subject" name="subject" required maxlength="150"></div>
+   <div class="field"><label for="message">Message</label><textarea id="message" name="message" required maxlength="3000"></textarea></div>
+   <button class="button" id="contact-submit" type="submit">Send message</button>
+   <p id="form-status" class="form-status" role="status"></p>
+  </form>
+ </div>
+</section>
+</main>
+<footer>
+  <div class="container footer-inner">
+    <a class="logo" href="#home" aria-label="Taija Martinez – home"><span class="bracket">&lt;</span>TM<span class="bracket">&gt;</span></a>
+    <p>Taija Martinez | Portfolio</p>
+    <div class="footer-links">
+      <!-- Add verified professional profile links here when available. -->
+      <a href="#contact">Contact</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
